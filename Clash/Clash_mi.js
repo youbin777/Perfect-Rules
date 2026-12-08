@@ -1199,13 +1199,14 @@ function main(config) {
   // 22. Region detection
   // ================================================================
 
+  // Numbered airport labels such as HK01 have no word boundary before the digits.
   var regionPatterns = {
 
     "香港": [
 
       /香港/i,
 
-      /\bHK\b/i,
+      /\bHK(?=\d|\b)/i,
 
       /HKG/i,
 
@@ -1222,7 +1223,7 @@ function main(config) {
 
       /台灣/i,
 
-      /\bTW\b/i,
+      /\bTW(?=\d|\b)/i,
 
       /TPE/i,
 
@@ -1241,7 +1242,7 @@ function main(config) {
 
       /日本/i,
 
-      /\bJP\b/i,
+      /\bJP(?=\d|\b)/i,
 
       /NRT/i,
 
@@ -1266,7 +1267,7 @@ function main(config) {
 
       /新加坡/i,
 
-      /\bSG\b/i,
+      /\bSG(?=\d|\b)/i,
 
       /SIN/i,
 
@@ -1283,7 +1284,7 @@ function main(config) {
 
       /韓國/i,
 
-      /\bKR\b/i,
+      /\bKR(?=\d|\b)/i,
 
       /ICN/i,
 
@@ -1302,7 +1303,7 @@ function main(config) {
 
       /美国/i,
 
-      /\bUS\b/i,
+      /\bUS(?=\d|\b)/i,
 
       /\bUSA\b/i,
 
